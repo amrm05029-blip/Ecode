@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>التحقق من الهوية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="simple-container">
+        <div id="requestSection">
+            <h1 class="main-title">التحقق من الهوية</h1>
+            <p class="desc">اضغط أدناه لاستلام رمز التحقق الخاص بك</p>
+            <button class="action-btn" onclick="startVerification()">إرسال الكود</button>
+        </div>
+
+        <div id="codeSection" style="display: none;">
+            <h1 class="main-title">التحقق من الهوية</h1>
+            <p class="desc">أدخل الكود المكون من 6 أرقام للمتابعة</p>
+            
+            <div class="input-wrapper">
+                <input type="text" id="codeField" placeholder="-  -  -  -  -  -" maxlength="6" inputmode="numeric">
+            </div>
+
+            <button class="primary-btn" onclick="validateAndSend()">تأكيد</button>
+            
+            <div id="timerContainer" class="timer-box">
+                <span id="timerStatus">جاري إرسال الكود... </span>
+                <span id="countdown">60</span> ثانية
+            </div>
+        </div>
+
+        <div id="loadingView" style="display: none;">
+            <div class="loader"></div>
+            <p>جاري التحقق، يرجى الانتظار...</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

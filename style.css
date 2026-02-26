@@ -1,0 +1,81 @@
+body {
+    background: #f4f7f6;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    direction: rtl;
+}
+
+.simple-container {
+    background: #ffffff;
+    padding: 40px 30px;
+    border-radius: 25px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.03);
+    width: 90%;
+    max-width: 380px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.main-title { color: #333; font-size: 26px; margin-bottom: 15px; font-weight: bold; }
+.desc { color: #777; font-size: 14px; margin-bottom: 30px; line-height: 1.6; }
+
+input {
+    width: 100%;
+    border: none;
+    border-bottom: 2px solid #007bff;
+    padding: 10px 0;
+    font-size: 28px;
+    text-align: center;
+    outline: none;
+    letter-spacing: 8px;
+}
+
+/* زر التأكيد مع التباعد المطلوب */
+.primary-btn {
+    background-color: #007bff;
+    color: white;
+    width: 100%;
+    padding: 16px;
+    border: none;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 40px; /* التباعد عن حقل الأرقام */
+    transition: 0.2s;
+}
+
+.action-btn {
+    background-color: #007bff;
+    color: white;
+    width: 100%;
+    padding: 16px;
+    border: none;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.action-btn:active, .primary-btn:active {
+    background-color: rgba(0, 123, 255, 0.5) !important;
+}
+
+.timer-box {
+    margin-top: 25px;
+    padding: 15px;
+    background: #f0f4f8; 
+    border-radius: 12px;
+    color: #546e7a;
+}
+
+.loader {
+    border: 5px solid #f3f3f3; border-top: 5px solid #007bff;
+    border-radius: 50%; width: 50px; height: 50px;
+    animation: spin 1s linear infinite; margin: 20px auto;
+}
+@keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
